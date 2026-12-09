@@ -1,0 +1,31 @@
+{
+  "version": 4,
+  "count": 96,
+  "pattern": "f_{index:04d}.webp, index starts at 1",
+  "desktop": {
+    "dir": "desktop",
+    "width": 1600,
+    "height": 900,
+    "quality": 62,
+    "bytes": 3776084
+  },
+  "mobile": {
+    "dir": "mobile",
+    "width": 960,
+    "height": 540,
+    "quality": 62,
+    "bytes": 1977186
+  },
+  "poster": "poster.webp",
+  "posterMobile": "poster-mobile.webp",
+  "start": "start.webp",
+  "startMobile": "start-mobile.webp",
+  "focalX": 0.7,
+  "lightWarp": 0.65,
+  "grade": 0.6,
+  "generator": "scripts/frames-from-clips.py",
+  "note": "From Higgsfield Kling 3.0 Pro clip(s), see IMAGE-SOURCES.md; start and poster stills as passed on the command line.",
+  "clips": [
+    "clip2.mp4"
+  ]
+}

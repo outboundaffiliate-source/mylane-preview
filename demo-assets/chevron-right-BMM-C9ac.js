@@ -1,0 +1,1 @@
+import{_ as e}from"./demo-network-guard-jF7-nKEh.js";var t=e(`chevron-right`,[[`path`,{d:`m9 18 6-6-6-6`,key:`mthhwq`}]]);export{t};
